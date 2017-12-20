@@ -1,6 +1,6 @@
 # Welcome to the `queasy-config` wiki!
 
-> Package `v-dem/queasy-config` is a part of Queasy PHP Framework, but easily can be used in any project.
+> Package `v-dem/queasy-config` is a part of [Queasy PHP Framework](https://github.com/v-dem/queasy-app/), but easily can be used in any project.
 
 This package was designed to have an easy-to-use configuration solution for small projects. 
 
