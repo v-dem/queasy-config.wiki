@@ -6,7 +6,7 @@ This package was designed to have an easy-to-use configuration solution for smal
 
 > All samples here are expected that `Composer` is installed and this package is in `require` section of your `composer.json`
 
-1. [Installation and basic usage](Installation-and-basic-usage).
-2. Advanced options.
+1. [Installation and basic usage](Installation-and-basic-usage)
+2. [Advanced options](Advanced-options)
 3. 
 
