@@ -8,5 +8,6 @@ This package was designed to have an easy-to-use configuration solution for smal
 
 1. [Installation and basic usage](1.-Installation-and-basic-usage)
 2. [Advanced options](2.-Advanced-options)
-3. 
+3. [Internals](3.-Internals)
+4. [Extending with new loaders](4.-Extending-with-new-loaders)
 
