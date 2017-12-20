@@ -1,1 +1,10 @@
-Welcome to the queasy-config wiki!
+# Welcome to the `queasy-config` wiki!
+
+> Package `queasy-config` is a part of Queasy PHP Framework, but easily can be used in any project.
+
+This package was designed to have an easy-to-use configuration solution for small projects. 
+
+> All samples here are expected that `Composer` is installed and this package is in `require` section of your `composer.json`
+
+1. 
+
